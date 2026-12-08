@@ -26,6 +26,14 @@ The legal and team details below were provided by the repository owner for publi
 - [Phung Ha](team/phung-ha.html) — Secretary General & Head of Bio-informatics Research (Bio-informatics & Ecological Data); phungha@lembem.com
 - [Minh Nguyen](team/minh-nguyen.html) — Lead Researcher (Emerging Media & Scientific Archiving); minhnguyen@lembem.com
 
+## Research priorities
+
+- Ecological archiving and open science dissemination.
+- Agricultural genomics, biodiversity and crop pathology.
+- Watershed hydrology, water quality and environmental modelling.
+
+These research themes complement the existing institutional disciplines. Proposed study areas include Chi Lang Commune and the Red River Delta; the homepage distinguishes proposed methods and research topics from published findings.
+
 ## Projects
 
 - **AgriSense Open Initiative:** Early-stage research and development; https://agrisense.lembem.com
