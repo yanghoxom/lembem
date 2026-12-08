@@ -22,9 +22,9 @@ The legal and team details below were provided by the repository owner for publi
 
 ## Research team
 
-- Hung Dao — Director of Research & Principal Investigator (Engineering Models & Open AI)
-- Phung Ha — Secretary General & Head of Bio-informatics Research
-- Minh Nguyen — Lead Researcher (Emerging Media & Scientific Archiving)
+- [Dao Van Hung (Hung Dao)](team/hung-dao.html) — Director of Research & Principal Investigator (Engineering Models & Open AI); hungdao@lembem.com
+- [Phung Ha](team/phung-ha.html) — Secretary General & Head of Bio-informatics Research (Bio-informatics & Ecological Data); phungha@lembem.com
+- [Minh Nguyen](team/minh-nguyen.html) — Lead Researcher (Emerging Media & Scientific Archiving); minhnguyen@lembem.com
 
 ## Projects
 
@@ -38,6 +38,7 @@ The VietBioNet page has a **research access request form** and a conditional ack
 
 - `index.html` — landing page with mission, pillars, initiatives, governance, publications, dataset anchor, support and contact
 - `governance.html` — registration details, roles and public-benefit commitments
+- `team/*.html` — individual institutional researcher profiles and contact information; shared `team/profile.css` stylesheet
 - `datasets/vietbionet/index.html` — dataset overview, access request form, delivery confirmation modal and CC BY-NC 4.0 notice
 - `privacy.html` — privacy notice
 - `terms.html` — website terms
