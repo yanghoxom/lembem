@@ -28,11 +28,11 @@ The legal and team details below were provided by the repository owner for publi
 
 ## Projects
 
-- **AgriSense Open Initiative:** Active Community Deployment; https://agrisense.lembem.com
+- **AgriSense Open Initiative:** Early-stage research and development; https://agrisense.lembem.com
 - **VietBioNet Dataset:** Open Access Dataset (CC BY-NC 4.0); https://lab.lembem.com/datasets/vietbionet
-- **EcoModel-VN:** In Development · Private. No publicly accessible source code or repository link.
+- **EcoModel-VN:** In Development. No public software release is advertised.
 
-The VietBioNet page has a **research access request form** and a conditional acknowledgement modal. It does not contain the actual dataset files. The EcoModel-VN repository remains intentionally private during development.
+The VietBioNet page has a **research access request form** and a conditional acknowledgement modal. It does not contain the actual dataset files. EcoModel-VN remains in development.
 
 ## Repo structure
 
@@ -53,4 +53,4 @@ The site is already configured for GitHub Pages from `main` and uses the custom 
 
 ## Licensing and third-party assets
 
-Original website text is designated CC BY-NC 4.0 unless otherwise noted. VietBioNet is designated CC BY-NC 4.0. EcoModel-VN remains private; its licence will be announced on release. These terms do **not** automatically extend to third-party images, fonts, logos, or source code that may be governed by different rights. The hero background and logo have been retained from the site's current design.
+Original website text is designated CC BY-NC 4.0 unless otherwise noted. VietBioNet is designated CC BY-NC 4.0. EcoModel-VN remains in development; its licence will be announced on release. These terms do **not** automatically extend to third-party images, fonts, logos, or source code that may be governed by different rights. The hero background and logo have been retained from the site's current design.
