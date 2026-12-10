@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="27" fill="#126A87"/><g stroke="#A6EAF7" stroke-width="6" stroke-linecap="round" fill="none"><path d="M32 87V41h12m-12 46h38"/><path d="M67 40l17 24-17 23m17-23 16 23m-16-23 16-24"/></g><circle cx="97" cy="30" r="7" fill="#ffffff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">LEMBEM LAB emblem</title>
+  <circle cx="32" cy="32" r="31" fill="#123D52"/>
+  <path fill="#83D2B2" d="M24 36C18 22 29 13 49 12C48 28 39 38 24 36Z"/>
+  <path d="M22 41C24 31 32 24 42 18" fill="none" stroke="#123D52" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M17 17V37C17 44 22 48 29 48C36 48 39 43 48 43" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 53C29 57 36 53 42 50C45 49 48 49 51 49" fill="none" stroke="#68C4DD" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

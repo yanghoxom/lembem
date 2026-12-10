@@ -51,7 +51,9 @@ The VietBioNet page has a **research access request form** and a conditional ack
 - `privacy.html` — privacy notice
 - `terms.html` — website terms
 - `CONTENT-LICENSE.md` — original website content licence
-- `favicon.svg` — LEMBEM icon
+- `images/lembem-mark.svg` — original LEMBEM vector emblem, used across the website and as the browser icon
+- `brand.css` — shared wordmark and emblem layout
+- `favicon.svg` — matching emblem for legacy favicon links
 - `CNAME` — GitHub Pages custom domain `lab.lembem.com`
 - `.nojekyll` — GitHub Pages static-content support
 
@@ -61,4 +63,4 @@ The site is already configured for GitHub Pages from `main` and uses the custom 
 
 ## Licensing and third-party assets
 
-Original website text is designated CC BY-NC 4.0 unless otherwise noted. VietBioNet is designated CC BY-NC 4.0. EcoModel-VN remains in development; its licence will be announced on release. These terms do **not** automatically extend to third-party images, fonts, logos, or source code that may be governed by different rights. The hero background and logo have been retained from the site's current design.
+Original website text is designated CC BY-NC 4.0 unless otherwise noted. VietBioNet is designated CC BY-NC 4.0. EcoModel-VN remains in development; its licence will be announced on release. These terms do **not** automatically extend to third-party images, fonts, logos, or source code that may be governed by different rights. The hero background has been retained from the site's current design. The LEMBEM emblem is an original vector mark combining a leaf, the letter L and a watercourse.

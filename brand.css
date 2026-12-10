@@ -1,0 +1,52 @@
+/* Shared LEMBEM visual identity. The leaf, L-shaped stem and watercourse
+   represent life sciences, the laboratory name and watershed research. */
+.lembem-brand {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 10px;
+  color: #123D52;
+  text-decoration: none;
+  vertical-align: middle;
+  line-height: 1.15;
+}
+.lembem-brand__mark {
+  display: block;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+}
+.lembem-brand__type { display: block; }
+.lembem-brand__name {
+  display: block;
+  color: #123D52;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: .015em;
+  white-space: nowrap;
+}
+.lembem-brand__tagline {
+  display: block;
+  margin-top: 3px;
+  color: #425C6A;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .005em;
+  white-space: nowrap;
+}
+.lembem-brand--compact { gap: 6px; }
+.lembem-brand--compact .lembem-brand__mark {
+  width: 26px;
+  height: 26px;
+  flex-basis: 26px;
+}
+.lembem-brand--compact .lembem-brand__name { font-size: 13px; }
+.lembem-brand:focus-visible { outline: 2px solid #126A87; outline-offset: 4px; }
+@media (max-width: 380px) {
+  .lembem-brand:not(.lembem-brand--compact) { gap: 8px; }
+  .lembem-brand:not(.lembem-brand--compact) .lembem-brand__mark {
+    width: 38px; height: 38px; flex-basis: 38px;
+  }
+  .lembem-brand:not(.lembem-brand--compact) .lembem-brand__name { font-size: 18px; }
+  .lembem-brand__tagline { font-size: 9px; }
+}
