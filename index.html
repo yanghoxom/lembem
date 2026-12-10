@@ -7,79 +7,10 @@
 
 <title>LEMBEM LAB — Open Science & Public-Benefit Research</title>
 <meta name="description" content="LEMBEM LAB advances open computational models, bio-informatics data and sustainable engineering research for communities in Vietnam."/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link rel="stylesheet" href="assets/tailwind.css"/>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "surface-container-low": "#EFF6FA",
-                        "on-secondary-fixed-variant": "#385973",
-                        "surface-container-highest": "#DBE9F0",
-                        "surface-dim": "#D4E4EC",
-                        "surface": "#F7FBFE",
-                        "tertiary": "#286C91",
-                        "on-surface-variant": "#425C6A",
-                        "tertiary-fixed": "#D2EDFA",
-                        "on-primary-fixed": "#062C43",
-                        "outline-variant": "#B4D4E1",
-                        "on-surface": "#142B3D",
-                        "tertiary-fixed-dim": "#9FD8ED",
-                        "on-secondary": "#ffffff",
-                        "inverse-on-surface": "#f1f0f4",
-                        "surface-tint": "#126A87",
-                        "on-primary-fixed-variant": "#0B506C",
-                        "on-tertiary-fixed": "#082840",
-                        "outline": "#718E9D",
-                        "on-tertiary": "#ffffff",
-                        "inverse-surface": "#153348",
-                        "secondary-container": "#DFEBF8",
-                        "on-secondary-container": "#4C6A88",
-                        "secondary-fixed": "#E4EDF9",
-                        "primary-container": "#32BCD2",
-                        "on-background": "#142B3D",
-                        "error-container": "#ffdad6",
-                        "primary-fixed-dim": "#91E9F2",
-                        "primary-fixed": "#D5F8FF",
-                        "on-error": "#ffffff",
-                        "on-primary": "#ffffff",
-                        "error": "#ba1a1a",
-                        "surface-container": "#E7F1F7",
-                        "surface-container-lowest": "#ffffff",
-                        "background": "#F7FBFE",
-                        "surface-variant": "#DBE9F0",
-                        "surface-bright": "#F7FBFE",
-                        "on-tertiary-container": "#12374E",
-                        "on-tertiary-fixed-variant": "#215A77",
-                        "on-error-container": "#93000a",
-                        "on-primary-container": "#0D4056",
-                        "tertiary-container": "#39A0BC",
-                        "on-secondary-fixed": "#122F48",
-                        "inverse-primary": "#91E9F2",
-                        "primary": "#126A87",
-                        "surface-container-high": "#E1EDF3",
-                        "secondary-fixed-dim": "#BFDBEF",
-                        "secondary": "#42698B"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    "fontFamily": {
-                        "headline": ["Lexend"],
-                        "body": ["Lexend"],
-                        "label": ["Lexend"]
-                    }
-                },
-            },
-        }
-    </script>
 <style>
         body { font-family: 'Lexend', sans-serif; }
         .material-symbols-outlined {
@@ -95,6 +26,14 @@
 <meta property="og:type" content="website"/>
 <meta property="og:title" content="LEMBEM LAB — Open Science & Public-Benefit Research"/>
 <meta property="og:description" content="Open computational models, bio-informatics data and sustainable engineering solutions for communities in Vietnam."/>
+<meta property="og:url" content="https://lab.lembem.com/"/>
+<meta property="og:site_name" content="LEMBEM LAB"/>
+<meta property="og:image" content="https://lab.lembem.com/images/lembem_hero_optimized.webp"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://lab.lembem.com/"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Laboratory for Emerging Media, Bio-informatics and Engineering Models (LEMBEM)","alternateName":["LEMBEM LAB","Viện Nghiên cứu Mô hình Kỹ thuật, Tin sinh học và Truyền thông Mới"],"url":"https://lab.lembem.com/","email":"contact@lembem.com","foundingDate":"2025-05-15","taxID":"2301284126","description":"Registered non-profit scientific and technological organization in Vietnam advancing open science in agricultural genomics, biodiversity and watershed hydrology.","address":{"@type":"PostalAddress","addressLocality":"Chi Lang Commune","addressRegion":"Bac Ninh Province","addressCountry":"VN"},"founder":{"@type":"Person","name":"Dao Van Hung"}}
+</script>
 <style>
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{overflow-x:hidden}
@@ -105,6 +44,8 @@ body{overflow-x:hidden}
 .research-grid{background-image:linear-gradient(rgba(18,106,135,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(18,106,135,.06) 1px,transparent 1px);background-size:36px 36px}
 .pill-card{transition:transform .25s,box-shadow .25s}
 .pill-card:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(18,106,135,.13)}
+.grid>*{min-width:0}dd,dt,h3{overflow-wrap:anywhere}
+@media print{header,.skip-link,footer nav,#nav-toggle{display:none!important}body{background:#fff}section{break-inside:avoid}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pill-card{transition:none}}
 </style><link rel="stylesheet" href="brand.css"/>
 </head>
@@ -114,12 +55,12 @@ body{overflow-x:hidden}
   <nav class="max-w-7xl mx-auto px-5 md:px-8 h-[82px] flex items-center justify-between gap-3 sm:gap-5" aria-label="Primary navigation">
     <a href="#top" class="lembem-brand" aria-label="LEMBEM LAB home"><img class="lembem-brand__mark" src="images/lembem-mark.svg" alt="" width="44" height="44"/><span class="lembem-brand__type"><strong class="lembem-brand__name">LEMBEM LAB</strong><span class="lembem-brand__tagline">Non-Profit Scientific Research</span></span></a>
     <div class="hidden xl:flex items-center gap-4 2xl:gap-7 text-[13px] font-semibold">
-      <a href="#about" class="text-on-surface-variant hover:text-primary transition-colors">About</a><a href="#pillars" class="text-on-surface-variant hover:text-primary transition-colors">Research Pillars</a><a href="#projects" class="text-on-surface-variant hover:text-primary transition-colors">Open Projects</a><a href="#governance" class="text-on-surface-variant hover:text-primary transition-colors">Governance</a><a href="#team" class="text-on-surface-variant hover:text-primary transition-colors">Team</a><a href="#publications" class="text-on-surface-variant hover:text-primary transition-colors">Publications</a><a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors">Contact</a>
+      <a href="#about" class="text-on-surface-variant hover:text-primary transition-colors">About</a><a href="#pillars" class="text-on-surface-variant hover:text-primary transition-colors">Research Pillars</a><a href="#projects" class="text-on-surface-variant hover:text-primary transition-colors">Open Projects</a><a href="#governance" class="text-on-surface-variant hover:text-primary transition-colors">Governance</a><a href="#team" class="text-on-surface-variant hover:text-primary transition-colors">Team</a><a href="#publications" class="text-on-surface-variant hover:text-primary transition-colors">Publications</a><a href="#impact" class="text-on-surface-variant hover:text-primary transition-colors">Impact</a><a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors">Contact</a>
     </div>
-    <div class="flex items-center gap-3"><a href="#support" class="hidden sm:inline-flex px-5 py-3 rounded-xl bg-primary text-white text-sm font-bold hover:bg-[#0B506C] transition-colors">Collaborate</a><button id="nav-toggle" type="button" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-outline-variant/50 text-primary" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation"><span class="material-symbols-outlined " aria-hidden="true">menu</span></button></div>
+    <div class="flex items-center gap-3"><a href="funders.html" class="hidden sm:inline-flex px-5 py-3 rounded-xl bg-primary text-white text-sm font-bold hover:bg-[#0B506C] transition-colors">For Funders</a><button id="nav-toggle" type="button" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-outline-variant/50 text-primary" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation"><span class="material-symbols-outlined " aria-hidden="true">menu</span></button></div>
   </nav>
   <div id="mobile-nav" class="hidden xl:hidden border-t border-outline-variant/30 bg-white px-6 py-4">
-    <div class="max-w-7xl mx-auto flex flex-col gap-4 text-sm font-semibold"><a href="#about" class="mobile-link hover:text-primary">About</a><a href="#pillars" class="mobile-link hover:text-primary">Research Pillars</a><a href="#projects" class="mobile-link hover:text-primary">Open Projects</a><a href="#governance" class="mobile-link hover:text-primary">Governance</a><a href="#team" class="mobile-link hover:text-primary">Team</a><a href="#publications" class="mobile-link hover:text-primary">Publications</a><a href="#contact" class="mobile-link hover:text-primary">Contact</a><a href="#support" class="mobile-link text-primary">Collaborate →</a></div>
+    <div class="max-w-7xl mx-auto flex flex-col gap-4 text-sm font-semibold"><a href="#about" class="mobile-link hover:text-primary">About</a><a href="#pillars" class="mobile-link hover:text-primary">Research Pillars</a><a href="#projects" class="mobile-link hover:text-primary">Open Projects</a><a href="#governance" class="mobile-link hover:text-primary">Governance</a><a href="#team" class="mobile-link hover:text-primary">Team</a><a href="#publications" class="mobile-link hover:text-primary">Publications</a><a href="#impact" class="mobile-link hover:text-primary">Impact</a><a href="#contact" class="mobile-link hover:text-primary">Contact</a><a href="funders.html" class="mobile-link text-primary">For Funders &amp; Partners →</a></div>
   </div>
 </header>
 <main id="main">
@@ -131,7 +72,7 @@ body{overflow-x:hidden}
       <p class="text-primary font-bold tracking-[.23em] uppercase text-xs md:text-sm mb-5">Open science · Vietnam · Public benefit</p>
       <h1 class="text-[clamp(2.5rem,5.35vw,5.3rem)] font-extrabold tracking-[-.055em] leading-[1.09] mb-7">Laboratory for <span class="text-primary">Emerging Media,</span> Bio-informatics and Engineering Models</h1>
       <p class="text-lg md:text-xl leading-relaxed text-on-surface-variant max-w-3xl mb-10">Advancing open science in agricultural genomics, biodiversity, crop health, watershed hydrology and environmental conservation through interdisciplinary research, scientific documentation and computational modelling in Vietnam.</p>
-      <div class="flex flex-wrap gap-4"><a href="#projects" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl font-bold text-sm md:text-base transition-all bg-primary text-white hover:bg-[#0B506C] shadow-lg shadow-primary/20">Explore Open Research <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span></a><a href="#governance" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl font-bold text-sm md:text-base transition-all bg-white/85 text-primary border border-primary/20 hover:border-primary/70">Non-Profit Charter & Governance <span class="material-symbols-outlined text-lg" aria-hidden="true">north_east</span></a></div>
+      <div class="flex flex-wrap gap-4"><a href="#projects" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl font-bold text-sm md:text-base transition-all bg-primary text-white hover:bg-[#0B506C] shadow-lg shadow-primary/20">Explore Open Research <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span></a><a href="#governance" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl font-bold text-sm md:text-base transition-all bg-white/85 text-primary border border-primary/20 hover:border-primary/70">Non-Profit Charter & Governance <span class="material-symbols-outlined text-lg" aria-hidden="true">north_east</span></a><a href="funders.html" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl font-bold text-sm md:text-base transition-all text-primary hover:underline">Funding brief <span class="material-symbols-outlined text-lg" aria-hidden="true">description</span></a></div>
       <div class="mt-11 flex items-center gap-3 text-sm text-on-surface-variant"><span class="material-symbols-outlined text-primary" aria-hidden="true">public</span> Research without paywalls. Technology for people.</div>
     </div>
   </div>
@@ -143,10 +84,17 @@ body{overflow-x:hidden}
       <div><p class="text-xs uppercase tracking-[.25em] text-primary font-bold mb-5">01 / About LEMBEM</p><h2 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-[1.12]">Our Mission &amp; <span class="text-primary">Public Benefit Mandate</span></h2></div>
       <div><p class="text-on-surface-variant text-lg leading-[1.85]">Founded on 15 May 2025 as a registered non-profit scientific and technological organization in Vietnam, LEMBEM bridges theoretical computation and real-world community challenges. Our mission is to develop and distribute free, open-access scientific models, datasets and technological tools for researchers, universities, farmers and underserved communities — without commercial barriers.</p><p class="mt-5 text-sm text-on-surface-variant">We prioritize transparent methodology, reproducibility, practical engineering and accessible knowledge dissemination.</p><p class="mt-5 text-sm text-on-surface-variant"><strong>Geographic focus:</strong> Northern Vietnam, with institutional headquarters in Chi Lang Commune, Bac Ninh Province.</p></div>
     </div>
-    <div class="grid md:grid-cols-3 gap-5">
-      <article class="p-8 md:p-9 rounded-3xl bg-white border border-outline-variant/25"><div class="text-5xl font-extrabold text-primary mb-4">100%</div><h3 class="font-bold text-xl mb-3">Open-Access Commitment</h3><p class="text-on-surface-variant leading-relaxed text-sm">Research outputs are intended for public access, with CC BY-NC 4.0 for VietBioNet data and appropriate open-source licensing for software once released.</p></article>
-      <article class="p-8 md:p-9 rounded-3xl bg-white border border-outline-variant/25"><div class="text-5xl font-extrabold text-primary mb-4">0%</div><h3 class="font-bold text-xl mb-3">Commercial Access Fees</h3><p class="text-on-surface-variant leading-relaxed text-sm">Our public-interest research model is designed around grants, donations and mission-aligned sponsorships rather than paywalled scientific access.</p></article>
-      <article class="p-8 md:p-9 rounded-3xl bg-white border border-outline-variant/25"><div class="text-5xl font-extrabold text-primary mb-4">03</div><h3 class="font-bold text-xl mb-3">Core Disciplines</h3><p class="text-on-surface-variant leading-relaxed text-sm">Emerging Media, Bio-informatics and Engineering Models — three complementary pillars connected by practical, open research.</p></article>
+    <p class="text-xs uppercase tracking-[.2em] text-on-surface-variant font-bold mb-4">VietBioNet v1.4 · Northern Vietnam · 2024–2026</p>
+    <div class="grid sm:grid-cols-3 gap-5">
+      <div class="p-8 md:p-9 rounded-3xl bg-white border border-outline-variant/25"><p class="text-5xl font-extrabold text-primary mb-4">14,820</p><h3 class="font-bold text-xl mb-3">Plant occurrence records</h3><p class="text-on-surface-variant leading-relaxed text-sm">Structured to Darwin Core with EML 2.2.0 metadata, so the data can be validated, cited and reused.</p></div>
+      <div class="p-8 md:p-9 rounded-3xl bg-white border border-outline-variant/25"><p class="text-5xl font-extrabold text-primary mb-4">1,180</p><h3 class="font-bold text-xl mb-3">Vascular plant taxa</h3><p class="text-on-surface-variant leading-relaxed text-sm">Recorded across Northern Vietnam, including Bac Ninh, Thai Nguyen, Son La and Lao Cai.</p></div>
+      <div class="p-8 md:p-9 rounded-3xl bg-white border border-outline-variant/25"><p class="text-5xl font-extrabold text-primary mb-4">1,420</p><h3 class="font-bold text-xl mb-3">Sampling events</h3><p class="text-on-surface-variant leading-relaxed text-sm">Plot- and visit-level events, giving every record a documented time, place and method.</p></div>
+    </div>
+    <p class="mt-4 text-xs text-on-surface-variant">Figures as reported in the <a class="underline hover:text-primary" href="research/vietbionet-darwin-core-data-paper.html">VietBioNet technical report</a>.</p>
+    <div class="mt-8 grid lg:grid-cols-[1fr_1fr] gap-5">
+      <div class="p-7 rounded-3xl bg-white border border-outline-variant/25"><h3 class="font-bold text-lg mb-2 flex items-center gap-2"><span class="material-symbols-outlined text-primary" aria-hidden="true">lock_open</span>Open by default</h3><p class="text-sm text-on-surface-variant leading-relaxed">Public outputs are released with standard metadata, a stated licence and, where available, persistent identifiers. Original website content is CC BY-NC 4.0, and there are no access fees for scientific outputs.</p></div>
+      <div class="p-7 rounded-3xl bg-white border border-outline-variant/25"><h3 class="font-bold text-lg mb-2 flex items-center gap-2"><span class="material-symbols-outlined text-primary" aria-hidden="true">shield</span>Protected where needed</h3><p class="text-sm text-on-surface-variant leading-relaxed">Precise coordinates that could reveal the location of smallholder farms are kept in a restricted layer and shared only under a data use agreement. See the <a class="text-primary font-semibold hover:underline" href="data-management-plan.html">Data Management Plan</a>.</p></div>
+    </div>
     </div>
   </div>
 </section>
@@ -155,9 +103,9 @@ body{overflow-x:hidden}
  <div class="max-w-7xl mx-auto px-6 md:px-8">
   <div class="max-w-3xl mb-14"><p class="text-xs uppercase tracking-[.25em] text-primary font-bold mb-5">02 / Fields of inquiry</p><h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">Three Core <span class="text-primary">Research Pillars</span></h2><p class="text-on-surface-variant text-lg">An interdisciplinary laboratory connecting scientific communication, agricultural genomics, biodiversity data and engineering models for environmental research.</p></div>
   <div class="grid lg:grid-cols-3 gap-7">
-   <article class="pill-card rounded-[2rem] border border-outline-variant/30 bg-surface-container-lowest p-9"><div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-primary-fixed mb-9"><span class="material-symbols-outlined text-primary text-4xl" aria-hidden="true">hub</span></div><div class="text-xs font-bold tracking-wider text-primary uppercase mb-3">Pillar 01 · EM</div><h3 class="text-2xl font-extrabold leading-tight mb-5">Ecological Archiving &amp; Open Science Dissemination</h3><p class="text-on-surface-variant leading-[1.8]">The emerging media research pillar explores scientific documentation, educational media and digital archives, including potential applications to ecological records, herbarium documentation and open science.</p><div class="mt-8 pt-6 border-t border-outline-variant/30 text-sm font-semibold text-primary">Scientific documentation · Ecological records · Open education</div></article>
-   <article class="pill-card rounded-[2rem] border border-outline-variant/30 bg-surface-container-lowest p-9"><div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-secondary-fixed mb-9"><span class="material-symbols-outlined text-[#4C6A88] text-4xl" aria-hidden="true">genetics</span></div><div class="text-xs font-bold tracking-wider text-primary uppercase mb-3">Pillar 02 · B</div><h3 class="text-2xl font-extrabold leading-tight mb-5">Agricultural Genomics &amp; Biodiversity</h3><p class="text-on-surface-variant leading-[1.8]">Analyzing agricultural genomics, biodiversity datasets and crop pathology models to support sustainable farming, transparent scientific collaboration and environmental conservation.</p><div class="mt-8 pt-6 border-t border-outline-variant/30 text-sm font-semibold text-primary">Crop pathology · Soil-plant biomarkers · VietBioNet</div></article>
-   <article class="pill-card rounded-[2rem] border border-outline-variant/30 bg-surface-container-lowest p-9"><div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-tertiary-fixed mb-9"><span class="material-symbols-outlined text-tertiary text-4xl" aria-hidden="true">developer_board</span></div><div class="text-xs font-bold tracking-wider text-primary uppercase mb-3">Pillar 03 · EM</div><h3 class="text-2xl font-extrabold leading-tight mb-5">Watershed Hydrology &amp; Environmental Modeling</h3><p class="text-on-surface-variant leading-[1.8]">Research in watershed hydrology and environmental modeling focuses on water quality, flood-risk simulation, agricultural runoff and local climate conditions. EcoModel-VN explores hydrological and ecological modeling for rural watershed applications.</p><div class="mt-8 pt-6 border-t border-outline-variant/30 text-sm font-semibold text-primary">Water quality · Flood simulation · Micro-climate</div></article>
+   <article class="pill-card rounded-[2rem] border border-outline-variant/30 bg-surface-container-lowest p-9"><div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-primary-fixed mb-9"><span class="material-symbols-outlined text-primary text-4xl" aria-hidden="true">hub</span></div><div class="text-xs font-bold tracking-wider text-primary uppercase mb-3">Pillar 01 · Emerging Media</div><h3 class="text-2xl font-extrabold leading-tight mb-5">Ecological Archiving &amp; Open Science Dissemination</h3><p class="text-on-surface-variant leading-[1.8]">The emerging media research pillar explores scientific documentation, educational media and digital archives, including potential applications to ecological records, herbarium documentation and open science.</p><div class="mt-8 pt-6 border-t border-outline-variant/30 text-sm font-semibold text-primary">Scientific documentation · Ecological records · Open education</div></article>
+   <article class="pill-card rounded-[2rem] border border-outline-variant/30 bg-surface-container-lowest p-9"><div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-secondary-fixed mb-9"><span class="material-symbols-outlined text-[#4C6A88] text-4xl" aria-hidden="true">genetics</span></div><div class="text-xs font-bold tracking-wider text-primary uppercase mb-3">Pillar 02 · Bio-informatics</div><h3 class="text-2xl font-extrabold leading-tight mb-5">Agricultural Genomics &amp; Biodiversity</h3><p class="text-on-surface-variant leading-[1.8]">Analyzing agricultural genomics, biodiversity datasets and crop pathology models to support sustainable farming, transparent scientific collaboration and environmental conservation.</p><div class="mt-8 pt-6 border-t border-outline-variant/30 text-sm font-semibold text-primary">Crop pathology · Soil-plant biomarkers · VietBioNet</div></article>
+   <article class="pill-card rounded-[2rem] border border-outline-variant/30 bg-surface-container-lowest p-9"><div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-tertiary-fixed mb-9"><span class="material-symbols-outlined text-tertiary text-4xl" aria-hidden="true">developer_board</span></div><div class="text-xs font-bold tracking-wider text-primary uppercase mb-3">Pillar 03 · Engineering Models</div><h3 class="text-2xl font-extrabold leading-tight mb-5">Watershed Hydrology &amp; Environmental Modeling</h3><p class="text-on-surface-variant leading-[1.8]">Research in watershed hydrology and environmental modeling focuses on water quality, flood-risk simulation, agricultural runoff and local climate conditions. EcoModel-VN explores hydrological and ecological modeling for rural watershed applications.</p><div class="mt-8 pt-6 border-t border-outline-variant/30 text-sm font-semibold text-primary">Water quality · Flood simulation · Micro-climate</div></article>
   </div>
  </div>
 </section>
@@ -165,9 +113,9 @@ body{overflow-x:hidden}
 <section id="research-methods" class="py-16 bg-surface-container-low border-t border-outline-variant/25" aria-labelledby="research-methods-heading">
  <div class="max-w-7xl mx-auto px-6 md:px-8">
   <h2 id="research-methods-heading" class="text-3xl md:text-4xl font-extrabold tracking-tight mb-5">Research Methods &amp; Documentation</h2>
-  <p class="max-w-4xl text-on-surface-variant leading-relaxed mb-8">The research program focuses on indigenous flora, crop pathology, agricultural biodiversity and watershed baseline data in Northern Vietnam, with Chi Lang Commune and the Red River Delta agro-ecological zones as proposed study areas.</p>
+  <p class="max-w-4xl text-on-surface-variant leading-relaxed mb-8">The research program focuses on indigenous flora, crop pathology, agricultural biodiversity and watershed baseline data in Northern Vietnam, with sampling to date across the Red River Delta and Northern Midlands, including Bac Ninh, Thai Nguyen, Son La and Lao Cai.</p>
   <div class="grid md:grid-cols-3 gap-5">
-   <article class="p-6 bg-white border border-outline-variant/25 rounded-2xl"><h3 class="font-bold text-lg mb-3">Biodiversity &amp; agricultural data</h3><p class="text-sm text-on-surface-variant leading-relaxed">Priorities include documenting specimen and data provenance, geographic coverage, record definitions and limitations. Darwin Core metadata and FAIR data principles are candidate approaches for ecological records.</p><a href="datasets/vietbionet/" class="inline-block mt-4 text-primary font-semibold text-sm hover:underline">Dataset information →</a></article>
+   <article class="p-6 bg-white border border-outline-variant/25 rounded-2xl"><h3 class="font-bold text-lg mb-3">Biodiversity &amp; agricultural data</h3><p class="text-sm text-on-surface-variant leading-relaxed">Specimen and data provenance, geographic coverage, record definitions and limitations are documented for every release. VietBioNet follows Darwin Core and FAIR data principles.</p><a href="datasets/vietbionet/" class="inline-block mt-4 text-primary font-semibold text-sm hover:underline">Dataset information →</a></article>
    <article class="p-6 bg-white border border-outline-variant/25 rounded-2xl"><h3 class="font-bold text-lg mb-3">Crop health &amp; field observations</h3><p class="text-sm text-on-surface-variant leading-relaxed">Evaluate methods for soil chemistry, moisture, leaf chlorophyll and micro-climate observations, including possible use of SPAD measurements, soil probes and field-validation protocols.</p><a href="https://agrisense.lembem.com/researcher-phung-ha.html" class="inline-block mt-4 text-primary font-semibold text-sm hover:underline">Research directions →</a></article>
    <article class="p-6 bg-white border border-outline-variant/25 rounded-2xl"><h3 class="font-bold text-lg mb-3">Hydrology &amp; environmental modelling</h3><p class="text-sm text-on-surface-variant leading-relaxed">EcoModel-VN investigates approaches to water-quality monitoring and flood-risk modelling. Candidate methods for evaluation include SWAT watershed modelling, surface-water sampling and empirical model validation.</p></article>
   </div>
@@ -184,7 +132,7 @@ body{overflow-x:hidden}
     </article>
     <article class="bg-white rounded-[2rem] overflow-hidden border border-outline-variant/25 flex flex-col shadow-sm">
       <div class="p-8 bg-[#D6EDF7] text-primary min-h-40 flex flex-col justify-between"><div class="text-primary/70 text-xs uppercase tracking-[.2em] font-bold">Open Knowledge Infrastructure</div><span class="material-symbols-outlined text-[70px] opacity-80 self-end" aria-hidden="true">dataset</span></div>
-      <div class="p-8 flex flex-col flex-1"><div class="text-xs text-primary font-bold mb-3">Open Scientific Data</div><h3 class="text-2xl font-extrabold mb-4">VietBioNet Dataset</h3><p class="text-on-surface-variant leading-relaxed flex-1">A released, curated, open-access collection of indigenous flora records and agricultural bio-markers from Northern Vietnam, designed to support student research, independent analysis and reproducible ecological studies.</p><div class="my-7"><span class="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-bold bg-surface-container-low text-on-surface-variant">Open Access Dataset · CC BY-NC 4.0</span></div><a href="datasets/vietbionet/" class="inline-flex gap-2 items-center text-primary font-bold hover:underline">Explore VietBioNet Dataset <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_outward</span></a></div>
+      <div class="p-8 flex flex-col flex-1"><div class="text-xs text-primary font-bold mb-3">Open Scientific Data</div><h3 class="text-2xl font-extrabold mb-4">VietBioNet Dataset</h3><p class="text-on-surface-variant leading-relaxed flex-1">A released, curated, open-access collection of indigenous flora records and agricultural bio-markers from Northern Vietnam, designed to support student research, independent analysis and reproducible ecological studies.</p><div class="my-7 flex flex-wrap gap-2"><span class="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-bold bg-surface-container-low text-on-surface-variant">Open Access Dataset · CC BY-NC 4.0</span><span class="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-bold bg-primary/10 text-primary">v1.4 · 14,820 records</span></div><a href="datasets/vietbionet/" class="inline-flex gap-2 items-center text-primary font-bold hover:underline">Explore VietBioNet Dataset <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_outward</span></a></div>
     </article>
     <article class="bg-white rounded-[2rem] overflow-hidden border border-outline-variant/25 flex flex-col shadow-sm">
       <div class="p-8 bg-[#E0EAF8] text-[#286C91] min-h-40 flex flex-col justify-between"><div class="text-[#286C91]/70 text-xs uppercase tracking-[.2em] font-bold">Sustainable Engineering</div><span class="material-symbols-outlined text-[70px] opacity-80 self-end" aria-hidden="true">water</span></div>
@@ -207,7 +155,7 @@ body{overflow-x:hidden}
    </dl></article>
    <article class="rounded-[2rem] bg-primary text-white p-8 md:p-10 relative overflow-hidden"><div class="relative z-10"><div class="flex items-center gap-3 mb-8"><span class="material-symbols-outlined text-white text-3xl" aria-hidden="true">volunteer_activism</span><h3 class="text-2xl font-bold">Non-Distribution Commitment</h3></div><p class="text-lg leading-[1.85] text-white/90">LEMBEM's stated operating mandate is scientific, educational and public-benefit research. Under its non-distribution principle, surplus funds, grants and donations are directed toward research infrastructure, open-source community projects and scientific education — not private shareholder dividends.</p><p class="mt-8 text-sm text-white/75">LEMBEM directs funding toward public research infrastructure, community projects and scientific education.</p></div><div class="absolute -right-28 -bottom-28 w-80 h-80 bg-white/10 rounded-full blur-3xl"></div></article>
   </div>
-  <div class="mt-8 flex flex-wrap gap-4"><a href="governance.html" class="inline-flex items-center gap-2 font-bold text-primary hover:underline">Read governance &amp; transparency statement <span class="material-symbols-outlined " aria-hidden="true">arrow_outward</span></a><a href="mailto:contact@lembem.com?subject=Institutional%20registration%20enquiry" class="inline-flex items-center gap-2 font-bold text-primary hover:underline">Request institutional details <span class="material-symbols-outlined " aria-hidden="true">mail</span></a></div>
+  <div class="mt-8 flex flex-wrap gap-4"><a href="governance.html" class="inline-flex items-center gap-2 font-bold text-primary hover:underline">Read governance &amp; transparency statement <span class="material-symbols-outlined " aria-hidden="true">arrow_outward</span></a><a href="mailto:contact@lembem.com?subject=Institutional%20registration%20enquiry" class="inline-flex items-center gap-2 font-bold text-primary hover:underline">Request institutional details <span class="material-symbols-outlined " aria-hidden="true">mail</span></a><a href="data-management-plan.html" class="inline-flex items-center gap-2 font-bold text-primary hover:underline">Data Management Plan <span class="material-symbols-outlined " aria-hidden="true">arrow_outward</span></a></div>
  </div>
 </section>
 
@@ -263,13 +211,13 @@ body{overflow-x:hidden}
  <div class="max-w-7xl mx-auto px-6 md:px-8">
   <div class="max-w-4xl mb-12"><p class="text-xs uppercase tracking-[.25em] text-primary font-bold mb-5">05 / Knowledge commons</p><h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-5">Publications &amp; <span class="text-primary">Open Resources</span></h2><p class="text-on-surface-variant text-lg">Explore dataset information, project documentation and the proposed research agenda.</p></div>
   <div class="grid md:grid-cols-3 gap-6">
-   <article class="bg-white rounded-3xl p-8 border border-outline-variant/25"><span class="material-symbols-outlined text-4xl text-primary mb-6" aria-hidden="true">menu_book</span><h3 class="text-xl font-bold mb-3">Research Documentation</h3><p class="text-on-surface-variant text-sm leading-relaxed mb-5">Current project descriptions and research directions are available through the dataset and AgriSense research profiles.</p><ul class="space-y-3 text-sm font-semibold text-primary"><li><a href="datasets/vietbionet/" class="hover:underline">VietBioNet: indigenous flora &amp; agricultural bio-markers →</a></li><li><a href="research/vietbionet-darwin-core-data-paper.html" class="hover:underline">Technical report: VietBioNet Darwin Core data publication &amp; governance →</a></li><li><a href="https://agrisense.lembem.com/researcher-phung-ha.html" class="hover:underline">AgriSense: agricultural research directions →</a></li></ul></article>
+   <article class="bg-white rounded-3xl p-8 border border-outline-variant/25"><span class="material-symbols-outlined text-4xl text-primary mb-6" aria-hidden="true">menu_book</span><h3 class="text-xl font-bold mb-3">Research Documentation</h3><p class="text-on-surface-variant text-sm leading-relaxed mb-5">Current project descriptions and research directions are available through the dataset and AgriSense research profiles.</p><ul class="space-y-3 text-sm font-semibold text-primary"><li><a href="datasets/vietbionet/" class="hover:underline">VietBioNet: indigenous flora &amp; agricultural bio-markers →</a></li><li><a href="research/vietbionet-darwin-core-data-paper.html" class="hover:underline">Technical report: VietBioNet Darwin Core data publication &amp; governance →</a></li><li><a href="data-management-plan.html" class="hover:underline">Data Management Plan (FAIR, Darwin Core, access tiers) →</a></li><li><a href="https://agrisense.lembem.com/researcher-phung-ha.html" class="hover:underline">AgriSense: agricultural research directions →</a></li></ul></article>
    <article class="bg-white rounded-3xl p-8 border border-outline-variant/25"><span class="material-symbols-outlined text-4xl text-primary mb-6" aria-hidden="true">developer_board</span><h3 class="text-xl font-bold mb-3">Engineering Models</h3><p class="text-on-surface-variant text-sm leading-relaxed mb-5">EcoModel-VN explores water-quality monitoring and flood-risk simulations. The project remains in development and no public software release is advertised.</p></article>
    <article id="datasets" class="bg-white rounded-3xl p-8 border border-outline-variant/25"><span class="material-symbols-outlined text-4xl text-primary mb-6" aria-hidden="true">database</span><h3 class="text-xl font-bold mb-3">Open Datasets</h3><p class="text-on-surface-variant text-sm leading-relaxed mb-5">VietBioNet contains open-access flora and agricultural bio-marker research data from Northern Vietnam under CC BY-NC 4.0.</p><a href="datasets/vietbionet/" class="text-primary text-sm font-bold hover:underline">Explore VietBioNet Dataset →</a></article>
   </div>
   <div class="mt-8 p-8 rounded-3xl bg-white border border-outline-variant/25">
-   <h3 class="text-2xl font-bold mb-4">Proposed Research Topics</h3>
-   <p class="text-sm text-on-surface-variant mb-5">Research agenda for proposed investigations and technical reports.</p>
+   <h3 class="text-2xl font-bold mb-4">Research Agenda</h3>
+   <p class="text-sm text-on-surface-variant mb-5">Planned investigations and technical reports, each tied to one of our open initiatives.</p>
    <ol class="list-decimal list-outside pl-6 space-y-4 text-sm leading-relaxed" style="list-style-type:decimal;list-style-position:outside" start="1">
     <li value="1" class="pl-1" style="display:list-item"><strong>Baseline Assessment of Indigenous Flora and Agricultural Bio-markers in Northern Vietnam</strong> <span class="text-on-surface-variant">— VietBioNet research direction.</span></li>
     <li value="2" class="pl-1" style="display:list-item"><strong>Soil Chemistry, Micro-climate Variability and Crop Pathogen Epidemiology in Bac Ninh Agro-Ecosystems</strong> <span class="text-on-surface-variant">— AgriSense research direction.</span></li>
@@ -281,15 +229,40 @@ body{overflow-x:hidden}
  </div>
 </section>
 
+<section id="impact" class="py-24 bg-surface" aria-labelledby="impact-heading">
+ <div class="max-w-7xl mx-auto px-6 md:px-8">
+  <div class="max-w-4xl mb-12"><p class="text-xs uppercase tracking-[.25em] text-primary font-bold mb-5">06 / Impact &amp; roadmap</p><h2 id="impact-heading" class="text-4xl md:text-5xl font-extrabold tracking-tight mb-5">From open data to <span class="text-primary">public benefit</span></h2><p class="text-on-surface-variant text-lg">What has been delivered, what is being prepared and how progress will be measured.</p></div>
+  <ol class="grid md:grid-cols-2 xl:grid-cols-4 gap-5 mb-10">
+   <li class="p-7 rounded-3xl bg-white border border-outline-variant/25"><span class="inline-flex px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 mb-4">Delivered</span><h3 class="font-bold text-lg mb-2">Registered non-profit research organization</h3><p class="text-sm text-on-surface-variant leading-relaxed">Registered on 15 May 2025 (254/QĐ-SKHCN) with published governance and a non-distribution commitment.</p></li>
+   <li class="p-7 rounded-3xl bg-white border border-outline-variant/25"><span class="inline-flex px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 mb-4">Delivered</span><h3 class="font-bold text-lg mb-2">VietBioNet v1.4</h3><p class="text-sm text-on-surface-variant leading-relaxed">14,820 occurrence records and 1,180 taxa, with a published technical report on standards and data governance.</p></li>
+   <li class="p-7 rounded-3xl bg-white border border-outline-variant/25"><span class="inline-flex px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-800 mb-4">In preparation</span><h3 class="font-bold text-lg mb-2">Darwin Core data paper</h3><p class="text-sm text-on-surface-variant leading-relaxed">A GBIF-compatible archive with a DOI snapshot, and a data paper for peer review.</p></li>
+   <li class="p-7 rounded-3xl bg-white border border-outline-variant/25"><span class="inline-flex px-3 py-1 rounded-full text-xs font-bold bg-sky-50 text-sky-800 mb-4">Planned</span><h3 class="font-bold text-lg mb-2">AgriSense and EcoModel-VN</h3><p class="text-sm text-on-surface-variant leading-relaxed">Field validation of crop-health methods and a first watershed model, released with an open licence.</p></li>
+  </ol>
+  <div class="rounded-3xl bg-surface-container-low border border-outline-variant/25 p-8 md:p-10">
+   <h3 class="text-2xl font-bold mb-2">How we will measure progress</h3>
+   <p class="text-sm text-on-surface-variant mb-6">Proposed indicators, reported openly alongside each release.</p>
+   <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3 text-sm text-on-surface-variant">
+    <li class="flex gap-2"><span class="material-symbols-outlined text-primary text-lg" aria-hidden="true">check_circle</span>Records published with persistent identifiers</li>
+    <li class="flex gap-2"><span class="material-symbols-outlined text-primary text-lg" aria-hidden="true">check_circle</span>Datasets and reports with a DOI</li>
+    <li class="flex gap-2"><span class="material-symbols-outlined text-primary text-lg" aria-hidden="true">check_circle</span>Peer-reviewed outputs</li>
+    <li class="flex gap-2"><span class="material-symbols-outlined text-primary text-lg" aria-hidden="true">check_circle</span>Open-source software releases</li>
+    <li class="flex gap-2"><span class="material-symbols-outlined text-primary text-lg" aria-hidden="true">check_circle</span>Data access requests fulfilled</li>
+    <li class="flex gap-2"><span class="material-symbols-outlined text-primary text-lg" aria-hidden="true">check_circle</span>Partner institutions and cooperatives</li>
+   </ul>
+   <a href="funders.html" class="inline-flex items-center gap-2 mt-8 font-bold text-primary hover:underline">Read the full funding brief <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+  </div>
+ </div>
+</section>
+
 <section id="support" class="relative py-24 overflow-hidden bg-primary text-white"><div class="absolute inset-0 opacity-[.07] research-grid"></div><div class="max-w-5xl mx-auto px-6 md:px-8 text-center relative">
-<p class="text-xs uppercase tracking-[.25em] font-bold text-white/75 mb-5">06 / Collaboration & grants</p>
+<p class="text-xs uppercase tracking-[.25em] font-bold text-white/75 mb-5">07 / Collaboration & grants</p>
 <h2 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-6">Support Open Science <span class="text-primary-fixed">in Vietnam</span></h2>
 <p class="text-lg md:text-xl leading-relaxed text-white/85 max-w-3xl mx-auto mb-10">We welcome academic collaboration and grant enquiries supporting biodiversity documentation, agricultural field-method development, watershed modelling and open research infrastructure.</p>
-<div class="flex flex-wrap justify-center gap-4"><a href="mailto:contact@lembem.com?subject=LEMBEM%20Research%20Partnership" class="px-8 py-4 bg-white text-primary font-bold rounded-xl hover:bg-primary-fixed transition-colors">Discuss Research Collaboration</a><a href="mailto:contact@lembem.com?subject=LEMBEM%20Grant%20Enquiry" class="px-8 py-4 bg-white/10 border border-white/50 text-white font-bold rounded-xl hover:bg-white/20 transition-colors">Grant Enquiries</a></div>
+<div class="flex flex-wrap justify-center gap-4"><a href="mailto:contact@lembem.com?subject=LEMBEM%20Research%20Partnership" class="px-8 py-4 bg-white text-primary font-bold rounded-xl hover:bg-primary-fixed transition-colors">Discuss Research Collaboration</a><a href="mailto:contact@lembem.com?subject=LEMBEM%20Grant%20Enquiry" class="px-8 py-4 bg-white/10 border border-white/50 text-white font-bold rounded-xl hover:bg-white/20 transition-colors">Grant Enquiries</a><a href="funders.html" class="px-8 py-4 bg-white/10 border border-white/50 text-white font-bold rounded-xl hover:bg-white/20 transition-colors">Funding Brief</a></div>
 <p class="mt-7 text-sm text-white/70">Contact the institute directly for information about collaboration and institutional documentation.</p></div></section>
 <section id="contact" class="py-24 bg-surface">
  <div class="max-w-7xl mx-auto px-6 md:px-8 grid lg:grid-cols-2 gap-12 items-center">
-  <div><p class="text-xs uppercase tracking-[.25em] text-primary font-bold mb-5">07 / Contact</p><h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">Connect With <span class="text-primary">LEMBEM LAB</span></h2><p class="text-on-surface-variant text-lg leading-relaxed">For open research, academic partnerships, grant enquiries, collaboration or requests for institutional documents, contact our team directly.</p></div>
+  <div><p class="text-xs uppercase tracking-[.25em] text-primary font-bold mb-5">08 / Contact</p><h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">Connect With <span class="text-primary">LEMBEM LAB</span></h2><p class="text-on-surface-variant text-lg leading-relaxed">For open research, academic partnerships, grant enquiries, collaboration or requests for institutional documents, contact our team directly.</p></div>
   <div class="p-9 rounded-[2rem] bg-surface-container-low border border-outline-variant/30"><p class="text-xs uppercase tracking-widest text-on-surface-variant font-bold mb-3">Official contact channel</p><a href="mailto:contact@lembem.com" class="text-xl md:text-3xl text-primary font-extrabold break-all hover:underline">contact@lembem.com</a><p class="mt-6 text-on-surface-variant">Chi Lang Commune, Bac Ninh Province, Vietnam</p><div class="mt-7 flex gap-4 flex-wrap"><a href="mailto:contact@lembem.com?subject=Research%20collaboration" class="inline-flex items-center gap-2 font-bold text-primary hover:underline"><span class="material-symbols-outlined " aria-hidden="true">mail</span> Write to the lab</a><a href="https://agrisense.lembem.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-bold text-primary hover:underline"><span class="material-symbols-outlined " aria-hidden="true">north_east</span> View AgriSense</a></div></div>
  </div>
 </section>
@@ -297,7 +270,7 @@ body{overflow-x:hidden}
 <footer class="bg-[#EAF3F9] border-t border-outline-variant/30 pt-16 pb-8">
  <div class="max-w-7xl mx-auto px-6 md:px-8 grid lg:grid-cols-[1.6fr_1fr_1fr] gap-10 pb-12">
   <div><a href="#top" class="lembem-brand" aria-label="LEMBEM LAB home"><img class="lembem-brand__mark" src="images/lembem-mark.svg" alt="" width="44" height="44"/><span class="lembem-brand__type"><strong class="lembem-brand__name">LEMBEM LAB</strong></span></a><p class="font-semibold mt-4 max-w-md">Laboratory for Emerging Media, Bio-informatics and Engineering Models</p><p class="text-sm text-on-surface-variant mt-2 max-w-md">Viện Nghiên cứu Mô hình Kỹ thuật, Tin sinh học và Truyền thông Mới</p><p class="text-sm text-on-surface-variant mt-4">Chi Lang Commune, Bac Ninh Province, Vietnam<br/>Registration 254/QĐ-SKHCN · Tax ID 2301284126 · Founded 15 May 2025</p></div>
-  <div><h3 class="font-bold mb-5">Quick Links</h3><div class="grid grid-cols-2 gap-3 text-sm text-on-surface-variant"><a class="hover:text-primary" href="#about">Mission</a><a class="hover:text-primary" href="#pillars">Research</a><a class="hover:text-primary" href="#projects">Projects</a><a class="hover:text-primary" href="#governance">Governance</a><a class="hover:text-primary" href="#team">Research Team</a><a class="hover:text-primary" href="governance.html">Charter &amp; Transparency</a><a class="hover:text-primary" href="#publications">Publications</a><a class="hover:text-primary" href="privacy.html">Privacy Policy</a><a class="hover:text-primary" href="terms.html">Terms of Non-Profit Use</a></div></div>
+  <div><h3 class="font-bold mb-5">Quick Links</h3><div class="grid grid-cols-2 gap-3 text-sm text-on-surface-variant"><a class="hover:text-primary" href="#about">Mission</a><a class="hover:text-primary" href="#pillars">Research</a><a class="hover:text-primary" href="#projects">Projects</a><a class="hover:text-primary" href="#governance">Governance</a><a class="hover:text-primary" href="#team">Research Team</a><a class="hover:text-primary" href="governance.html">Charter &amp; Transparency</a><a class="hover:text-primary" href="#publications">Publications</a><a class="hover:text-primary" href="funders.html">Funding Brief</a><a class="hover:text-primary" href="data-management-plan.html">Data Management Plan</a><a class="hover:text-primary" href="privacy.html">Privacy Policy</a><a class="hover:text-primary" href="terms.html">Terms of Non-Profit Use</a></div></div>
   <div><h3 class="font-bold mb-5">Get in touch</h3><a href="mailto:contact@lembem.com" class="font-semibold text-primary hover:underline">contact@lembem.com</a><p class="text-sm text-on-surface-variant mt-4">Collaboration · Research · Grants</p></div>
  </div>
  <div class="max-w-7xl mx-auto px-6 md:px-8 border-t border-outline-variant/35 pt-7 text-xs leading-relaxed text-on-surface-variant">© 2026 LEMBEM (Laboratory for Emerging Media, Bio-informatics and Engineering Models). Registered non-profit scientific and technological organization in Vietnam. Website content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer" class="underline hover:text-primary">Creative Commons CC BY-NC 4.0</a> unless otherwise noted.</div>

@@ -1,0 +1,62 @@
+/** Build config for the static stylesheet used by every page.
+ *  Rebuild with: npm install && npm run build:css  (output: assets/tailwind.css) */
+module.exports = {
+  darkMode: "class",
+  content: ["./*.html", "./team/*.html", "./datasets/**/*.html", "./research/*.html"],
+  theme: {
+    extend: {
+      colors: {
+        "surface-container-low": "#EFF6FA",
+        "on-secondary-fixed-variant": "#385973",
+        "surface-container-highest": "#DBE9F0",
+        "surface-dim": "#D4E4EC",
+        "surface": "#F7FBFE",
+        "tertiary": "#286C91",
+        "on-surface-variant": "#425C6A",
+        "tertiary-fixed": "#D2EDFA",
+        "on-primary-fixed": "#062C43",
+        "outline-variant": "#B4D4E1",
+        "on-surface": "#142B3D",
+        "tertiary-fixed-dim": "#9FD8ED",
+        "on-secondary": "#ffffff",
+        "inverse-on-surface": "#f1f0f4",
+        "surface-tint": "#126A87",
+        "on-primary-fixed-variant": "#0B506C",
+        "on-tertiary-fixed": "#082840",
+        "outline": "#718E9D",
+        "on-tertiary": "#ffffff",
+        "inverse-surface": "#153348",
+        "secondary-container": "#DFEBF8",
+        "on-secondary-container": "#4C6A88",
+        "secondary-fixed": "#E4EDF9",
+        "primary-container": "#32BCD2",
+        "on-background": "#142B3D",
+        "error-container": "#ffdad6",
+        "primary-fixed-dim": "#91E9F2",
+        "primary-fixed": "#D5F8FF",
+        "on-error": "#ffffff",
+        "on-primary": "#ffffff",
+        "error": "#ba1a1a",
+        "surface-container": "#E7F1F7",
+        "surface-container-lowest": "#ffffff",
+        "background": "#F7FBFE",
+        "surface-variant": "#DBE9F0",
+        "surface-bright": "#F7FBFE",
+        "on-tertiary-container": "#12374E",
+        "on-tertiary-fixed-variant": "#215A77",
+        "on-error-container": "#93000a",
+        "on-primary-container": "#0D4056",
+        "tertiary-container": "#39A0BC",
+        "on-secondary-fixed": "#122F48",
+        "inverse-primary": "#91E9F2",
+        "primary": "#126A87",
+        "surface-container-high": "#E1EDF3",
+        "secondary-fixed-dim": "#BFDBEF",
+        "secondary": "#42698B"
+      },
+      borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+      fontFamily: { headline: ["Lexend"], body: ["Lexend"], label: ["Lexend"] }
+    }
+  },
+  plugins: [require("@tailwindcss/container-queries")]
+};

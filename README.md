@@ -1,10 +1,16 @@
 # LEMBEM LAB
 
+[![GitHub Pages](https://github.com/yanghoxom/lembem/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/yanghoxom/lembem/actions/workflows/pages/pages-build-deployment)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-126A87.svg)](LICENSE)
+[![Content: CC BY-NC 4.0](https://img.shields.io/badge/content-CC%20BY--NC%204.0-126A87.svg)](CONTENT-LICENSE.md)
+
 Official static research website for the Laboratory for Emerging Media, Bio-informatics and Engineering Models (LEMBEM), built with the visual design language of the [AgriSense project](https://github.com/yanghoxom/agrisense-ai).
 
 **Site:** https://lab.lembem.com  
 **Repository:** `yanghoxom/lembem`  
-**Technology:** static HTML, Tailwind CSS via CDN, Lexend and Material Symbols.
+**Technology:** static HTML, a pre-built Tailwind CSS stylesheet (`assets/tailwind.css`), Lexend and Material Symbols.
+**Cite:** see [`CITATION.cff`](CITATION.cff) (use "Cite this repository" on GitHub).
+**For funders and partners:** [Funding brief](https://lab.lembem.com/funders.html) · [Data Management Plan](https://lab.lembem.com/data-management-plan.html)
 
 ## Institutional information
 
@@ -46,23 +52,31 @@ The VietBioNet page has a **research access request form** and a conditional ack
 
 ## Repo structure
 
-- `index.html` — landing page with mission, pillars, initiatives, governance, publications, dataset anchor, support and contact
+- `index.html` — landing page: mission, dataset figures, pillars, initiatives, governance, team, publications, impact and roadmap, support and contact
+- `funders.html` — funding and partnership brief (printable)
+- `data-management-plan.html` — data management plan (FAIR, Darwin Core, access tiers, ethics)
 - `governance.html` — registration details, roles and public-benefit commitments
-- `team/*.html` — individual institutional researcher profiles and contact information; shared `team/profile.css` stylesheet
-- `datasets/vietbionet/index.html` — dataset overview, access request form, delivery confirmation modal and CC BY-NC 4.0 notice
-- `privacy.html` — privacy notice
-- `terms.html` — website terms
-- `CONTENT-LICENSE.md` — original website content licence
-- `images/lembem-mark.svg` — original LEMBEM vector emblem, used across the website and as the browser icon
-- `brand.css` — shared wordmark and emblem layout
-- `favicon.svg` — matching emblem for legacy favicon links
-- `CNAME` — GitHub Pages custom domain `lab.lembem.com`
+- `team/*.html` — individual institutional researcher profiles; shared `team/profile.css`
+- `datasets/vietbionet/index.html` — dataset overview and access request form
+- `research/vietbionet-darwin-core-data-paper.html` — technical report on the Darwin Core data paper
+- `privacy.html`, `terms.html`, `404.html` — policies and error page
+- `assets/tailwind.css` — generated stylesheet; source config in `tailwind.config.js` and `src/tailwind.css`
+- `brand.css`, `favicon.svg`, `images/` — brand assets (`images/lembem-mark.svg` is the original LEMBEM emblem)
+- `robots.txt`, `sitemap.xml` — search-engine files
+- `LICENSE`, `CONTENT-LICENSE.md`, `CITATION.cff`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CHANGELOG.md` — repository governance
 - `.nojekyll` — GitHub Pages static-content support
+
+## Local preview and build
+
+```bash
+python3 -m http.server 8080   # open http://localhost:8080
+npm install && npm run build:css   # only after adding new Tailwind classes
+```
 
 ## Hosting
 
-The site is already configured for GitHub Pages from `main` and uses the custom domain in `CNAME`. Static updates committed to `main` should trigger Pages deployment. No build command is required.
+The site is already configured for GitHub Pages from `main` and uses the custom domain set in the repository Pages settings. Static updates committed to `main` trigger Pages deployment. Only the stylesheet is generated; commit the rebuilt `assets/tailwind.css` with any change that adds new Tailwind classes.
 
 ## Licensing and third-party assets
 
-Original website text is designated CC BY-NC 4.0 unless otherwise noted. VietBioNet is designated CC BY-NC 4.0. EcoModel-VN remains in development; its licence will be announced on release. These terms do **not** automatically extend to third-party images, fonts, logos, or source code that may be governed by different rights. The hero background has been retained from the site's current design. The LEMBEM emblem is an original vector mark combining a leaf, the letter L and a watercourse.
+Website source code is MIT-licensed (see `LICENSE`). Original website text is designated CC BY-NC 4.0 unless otherwise noted. VietBioNet is designated CC BY-NC 4.0. EcoModel-VN remains in development; its licence will be announced on release. These terms do **not** automatically extend to third-party images, fonts, logos, or source code that may be governed by different rights. The hero background has been retained from the site's current design. The LEMBEM emblem is an original vector mark combining a leaf, the letter L and a watercourse.
