@@ -6,11 +6,11 @@
 
 Official static research website for the Laboratory for Emerging Media, Bio-informatics and Engineering Models (LEMBEM), built with the visual design language of the [AgriSense project](https://github.com/yanghoxom/agrisense-ai).
 
-**Site:** https://lab.lembem.com  
+**Site:** https://lembem.com  
 **Repository:** `yanghoxom/lembem`  
 **Technology:** static HTML, a pre-built Tailwind CSS stylesheet (`assets/tailwind.css`), Lexend and Material Symbols.
 **Cite:** see [`CITATION.cff`](CITATION.cff) (use "Cite this repository" on GitHub).
-**For funders and partners:** [Funding brief](https://lab.lembem.com/funders.html) · [Data Management Plan](https://lab.lembem.com/data-management-plan.html)
+**For funders and partners:** [Funding brief](https://lembem.com/funders.html) · [Data Management Plan](https://lembem.com/data-management-plan.html)
 
 ## Institutional information
 
@@ -22,7 +22,7 @@ The legal and team details below were provided by the repository owner for publi
 - **Registration:** 254/QĐ-SKHCN
 - **Tax ID:** 2301284126
 - **Founded:** 2025-05-15
-- **Headquarters:** Chi Lang Commune, Bac Ninh Province, Vietnam
+- **Headquarters:** Chi Lang, Bac Ninh Province, Vietnam
 - **Legal representative:** Dao Van Hung (Hung Dao), Director of Research & Legal Representative
 - **Email:** contact@lembem.com
 
@@ -40,12 +40,12 @@ The legal and team details below were provided by the repository owner for publi
 - Agricultural genomics, biodiversity and crop pathology.
 - Watershed hydrology, water quality and environmental modelling.
 
-These research themes complement the existing institutional disciplines. Proposed study areas include Chi Lang Commune and the Red River Delta; the homepage distinguishes proposed methods and research topics from published findings.
+These research themes complement the existing institutional disciplines. Sampling to date spans the Red River Delta and Northern Midlands; the homepage distinguishes delivered work from planned work.
 
 ## Projects
 
 - **AgriSense Open Initiative:** Early-stage research and development; https://agrisense.lembem.com
-- **VietBioNet Dataset:** Open Access Dataset (CC BY-NC 4.0); https://lab.lembem.com/datasets/vietbionet
+- **VietBioNet Dataset:** Open Access Dataset (CC BY-NC 4.0); https://lembem.com/datasets/vietbionet
 - **EcoModel-VN:** In Development. No public software release is advertised.
 
 The VietBioNet page has a **research access request form** and a conditional acknowledgement modal. It does not contain the actual dataset files. EcoModel-VN remains in development.
@@ -64,6 +64,7 @@ The VietBioNet page has a **research access request form** and a conditional ack
 - `brand.css`, `favicon.svg`, `images/` — brand assets (`images/lembem-mark.svg` is the original LEMBEM emblem)
 - `robots.txt`, `sitemap.xml` — search-engine files
 - `LICENSE`, `CONTENT-LICENSE.md`, `CITATION.cff`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CHANGELOG.md` — repository governance
+- `CNAME` — GitHub Pages custom domain `lembem.com`
 - `.nojekyll` — GitHub Pages static-content support
 
 ## Local preview and build
@@ -75,7 +76,7 @@ npm install && npm run build:css   # only after adding new Tailwind classes
 
 ## Hosting
 
-The site is already configured for GitHub Pages from `main` and uses the custom domain set in the repository Pages settings. Static updates committed to `main` trigger Pages deployment. Only the stylesheet is generated; commit the rebuilt `assets/tailwind.css` with any change that adds new Tailwind classes.
+The site is already configured for GitHub Pages from `main` and uses the custom domain in `CNAME` (`lembem.com`). Static updates committed to `main` trigger Pages deployment. Only the stylesheet is generated; commit the rebuilt `assets/tailwind.css` with any change that adds new Tailwind classes.
 
 ## Licensing and third-party assets
 

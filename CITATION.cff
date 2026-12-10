@@ -5,11 +5,11 @@ type: software
 version: 1.0.0
 date-released: 2026-12-10
 license: MIT
-url: "https://lab.lembem.com"
+url: "https://lembem.com"
 repository-code: "https://github.com/yanghoxom/lembem"
 authors:
   - name: "LEMBEM LAB (Laboratory for Emerging Media, Bio-informatics and Engineering Models)"
-    address: "Chi Lang Commune, Bac Ninh Province"
+    address: "Chi Lang, Bac Ninh Province"
     country: VN
     email: "contact@lembem.com"
 keywords:
