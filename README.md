@@ -62,7 +62,7 @@ The VietBioNet page has a **research access request form** and a conditional ack
 - `privacy.html`, `terms.html`, `404.html` — policies and error page
 - `assets/tailwind.css` — generated stylesheet; source config in `tailwind.config.js` and `src/tailwind.css`
 - `brand.css`, `favicon.svg`, `images/` — brand assets (`images/lembem-mark.svg` is the original LEMBEM emblem)
-- `robots.txt`, `sitemap.xml` — search-engine files
+- `robots.txt` — crawler rules (all pages carry a `noindex` robots meta tag; do not add `Disallow`, or crawlers cannot read the tag)
 - `LICENSE`, `CONTENT-LICENSE.md`, `CITATION.cff`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CHANGELOG.md` — repository governance
 - `CNAME` — GitHub Pages custom domain `lembem.com`
 - `.nojekyll` — GitHub Pages static-content support

@@ -2,6 +2,12 @@
 
 All notable changes to the website are recorded here. Dates use YYYY-MM-DD.
 
+## [1.0.2] - 2026-12-10
+
+### Changed
+- All pages now carry `noindex, nofollow, noarchive` robots meta tags so search engines do not index the site.
+- Removed `sitemap.xml` and its reference in `robots.txt`.
+
 ## [1.0.1] - 2026-12-10
 
 ### Changed
