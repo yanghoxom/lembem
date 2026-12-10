@@ -33,6 +33,7 @@ The legal and team details below were provided by the repository owner for publi
 - [Nguyen Van Minh (Minh Nguyen)](team/minh-nguyen.html) — Lead Researcher (Emerging Media & Scientific Archiving); minhnguyen@lembem.com
 - [Dao Dinh Cuong (Cuong Dao)](team/cuong-dao.html) — Research Fellow — Spatial Modeling & Field Observation Systems (3D Watershed Terrain & Botanical Morphometrics); cuongdao@lembem.com
 - [Nguyen Van Ngoan (Nguyen Ngoan)](team/nguyen-ngoan.html) — Research Specialist — Open-Science Data Infrastructure & Telemetry (Environmental Telemetry & Ecological Data Repositories); ngoannguyen@lembem.com
+- [Vu Thi Cham (Cham Vu)](team/cham-vu.html) — Research Fellow — Scientific Quality Assurance & Protocol Validation (Ecological Data Integrity, Sensor Calibration & Protocol Reproducibility); chamvu@lembem.com
 
 ## Research priorities
 
