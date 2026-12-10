@@ -25,6 +25,8 @@ The legal and team details below were provided by the repository owner for publi
 - [Dao Van Hung (Hung Dao)](team/hung-dao.html) — Director of Research & Principal Investigator (Engineering Models & Open AI); hungdao@lembem.com
 - [Phung Ha](team/phung-ha.html) — Secretary General & Head of Bio-informatics Research (Bio-informatics & Ecological Data); phungha@lembem.com
 - [Minh Nguyen](team/minh-nguyen.html) — Lead Researcher (Emerging Media & Scientific Archiving); minhnguyen@lembem.com
+- [Cuong Dao](team/cuong-dao.html) — Research Fellow — Spatial Modeling & Field Observation Systems (3D Watershed Terrain & Botanical Morphometrics); cuongdao@lembem.com
+- [Nguyen Ngoan](team/nguyen-ngoan.html) — Research Specialist — Open-Science Data Infrastructure & Telemetry (Environmental Telemetry & Ecological Data Repositories); ngoannguyen@lembem.com
 
 ## Research priorities
 
